@@ -1,0 +1,26 @@
+# Môi trường Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env/
+.venv/
+
+# Cấu hình bảo mật và chứng chỉ (RẤT QUAN TRỌNG)
+srcs/.env
+srcs/certs/*.key
+srcs/certs/*.p12
+srcs/certs/bundle.zip
+
+# File tạm thời và log sinh ra trong quá trình test
+srcs/SOC/logs_sample/
+srcs/SOC/tmp_*.log
+srcs/tmp_doc.json
+count.json
+
+# File hệ thống điều hành
+.DS_Store
+Thumbs.db

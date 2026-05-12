@@ -1,0 +1,7 @@
+﻿instances:
+  - name: elasticsearch
+    dns: [elasticsearch]
+  - name: logstash
+    dns: [logstash]
+  - name: kibana
+    dns: [kibana]
